@@ -1,4 +1,6 @@
+Wortschatz 5.6 – GitHub Pages
+Alle Dateien ins bestehende Repository hochladen. Alte Rätsel und Links bleiben als Altbestand erhalten. Neue Tagesrätsel ab 17.12.2026.
 Wortschatz 5.1 – GitHub Pages
 Alle Dateien direkt im bestehenden Repository hochladen, Commit changes, Pages-Deployment prüfen. Die Adresse bleibt gleich. Tagesrätsel: Schweizer Datum, mittlere Schwierigkeit; freies Spiel weiterhin verfügbar. Alte Spielstände und WS50-Codes bleiben kompatibel.
 
-Version 5.2: Meine Statistik, CSV-Export und lokale Tagesraetsel-Serien. Bestehende Spielstaende bleiben kompatibel.
+Version 5.6: Meine Statistik, CSV-Export und lokale Tagesraetsel-Serien. Bestehende Spielstaende bleiben kompatibel.
