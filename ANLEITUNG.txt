@@ -1,10 +1,2 @@
-WORTSCHATZ 5.0 BETA
-
-1. ZIP entpacken. Den Ordner wortschatz_netlify (index.html direkt darin) bei https://app.netlify.com/drop hochladen. Am besten vorher einloggen.
-2. Die von Netlify erzeugte HTTPS-Adresse öffnen.
-3. Auf iPhone in Safari: Teilen > Zum Home-Bildschirm > gegebenenfalls Als Web-App öffnen > Hinzufügen.
-4. App einmal online öffnen, anschliessend im Flugmodus neu öffnen und spielen.
-5. Unter Rätsel teilen einen Link versenden; Empfänger benötigt kein Konto.
-6. Aktualisierungen im bestehenden Netlify-Projekt unter Deploys hochladen, nicht als neues Projekt.
-
-Beta: Wortliste automatisch gefiltert, nicht vollständig sprachlich geprüft. Spielstände lokal, keine Synchronisation. Rätsel-Links sind an den Datenbankstand gebunden. Keine Garantie für dauerhafte Offline-Speicherung durch iOS. Quellen und Lizenz siehe QUELLEN.txt.
+Wortschatz 5.1 – GitHub Pages
+Alle Dateien direkt im bestehenden Repository hochladen, Commit changes, Pages-Deployment prüfen. Die Adresse bleibt gleich. Tagesrätsel: Schweizer Datum, mittlere Schwierigkeit; freies Spiel weiterhin verfügbar. Alte Spielstände und WS50-Codes bleiben kompatibel.
