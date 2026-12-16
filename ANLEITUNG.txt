@@ -1,2 +1,4 @@
 Wortschatz 5.1 – GitHub Pages
 Alle Dateien direkt im bestehenden Repository hochladen, Commit changes, Pages-Deployment prüfen. Die Adresse bleibt gleich. Tagesrätsel: Schweizer Datum, mittlere Schwierigkeit; freies Spiel weiterhin verfügbar. Alte Spielstände und WS50-Codes bleiben kompatibel.
+
+Version 5.2: Meine Statistik, CSV-Export und lokale Tagesraetsel-Serien. Bestehende Spielstaende bleiben kompatibel.
